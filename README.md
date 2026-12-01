@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 ï»¿<p align="center">
   <img alt="MP SKILL ê¢â¬â Skills para agentes de IA" src="assets/readme-hero.png" />
 </p>
