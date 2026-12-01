@@ -30,7 +30,7 @@ Curso completo em portuguêÂªs explicando os fundamentos, a estrutura do rep
 | **T2 ê¢â¬â Sobre o RepositêÂ³rio** ê°Å¸âÂ¦ | Blue | Origem do projeto, filosofia, estrutura de pastas e instalaêÂ§êÂ£o. 3 mêÂ³dulos. |
 | **T3 ê¢â¬â Uso AvanêÂ§ado** ê°Å¸Â§Â© | Purple | ComposiêÂ§êÂ£o de skills, customizaêÂ§êÂ£o e integraêÂ§êÂ£o cross-runtime (Claude Code, Codex, MCP, CI/CD). 3 mêÂ³dulos. |
 
-**ê°Å¸ââ° Acesse o curso: [https://linnoff88-dev.github.io/arckhe-/curso-skills/](https://linnoff88-dev.github.io/arckhe-/curso-skills/)**
+**ê°Å¸ââ° Acesse o curso: [https://linnoff88-dev.github.io/arckhe-mp-skill/arckhe-/curso-skills/](https://linnoff88-dev.github.io/arckhe-mp-skill/arckhe-/curso-skills/)**
 
 Os arquivos do curso ficam em [`curso-skills/`](./curso-skills/).
 
@@ -65,7 +65,7 @@ Lista completa traduzida em [`docs/pt-BR/skills-pt-BR.md`](./docs/pt-BR/skills-p
 npx skills@latest add mattpocock/skills
 ```
 
-Selecione `/setup-matt-pocock-skills` na lista, depois rode esse comando dentro do seu agente. Detalhes no [MêÂ³dulo 2.3 do curso](https://linnoff88-dev.github.io/arckhe-/curso-skills/curso/trilha2/modulo-2-3.html).
+Selecione `/setup-matt-pocock-skills` na lista, depois rode esse comando dentro do seu agente. Detalhes no [MêÂ³dulo 2.3 do curso](https://linnoff88-dev.github.io/arckhe-mp-skill/arckhe-/curso-skills/curso/trilha2/modulo-2-3.html).
 
 ---
 
