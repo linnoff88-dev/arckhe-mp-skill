@@ -37,7 +37,7 @@ Os arquivos do curso ficam em [`curso-skills/`](./curso-skills/).
 | **[`docs/pt-BR/`](./docs/pt-BR/)** | Tradução PT-BR do README, do CONTEXT.md e índice de todas as skills. |
 | **[`CONTEXT.md`](./CONTEXT.md)** | Linguagem ubíqua do repo — termos canônicos (Issue tracker, Issue, Triage role). |
 | **[`CLAUDE.md`](./CLAUDE.md)** | Convenções do projeto carregadas automaticamente pelo Claude Code. |
-| **[`.claude-plugin/plugin.json`](./.claude-plugin/plugin.json)** | Manifest do plugin pra Claude Code descobrir as skills. |
+| **[`.claude-plugin/plugin.json`](https://linnoff88-dev.github.io/arckhe-mp-skill/)** | Manifest do plugin pra Claude Code descobrir as skills. |
 
 ### Skills disponíveis (resumo)
 

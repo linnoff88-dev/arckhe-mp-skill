@@ -57,8 +57,8 @@ Eu construí estas skills como uma forma de corrigir modos de falha comuns que v
 
 **A Correçêo** é usar:
 
-- [`/grill-me`](./skills/productivity/grill-me/SKILL.md) — para usos fora de código
-- [`/grill-with-docs`](./skills/engineering/grill-with-docs/SKILL.md) — igual ao [`/grill-me`](./skills/productivity/grill-me/SKILL.md), mas adiciona mais coisas boas (veja abaixo)
+- [`/grill-me`](https://linnoff88-dev.github.io/arckhe-mp-skill/) — para usos fora de código
+- [`/grill-with-docs`](https://linnoff88-dev.github.io/arckhe-mp-skill/) — igual ao [`/grill-me`](https://linnoff88-dev.github.io/arckhe-mp-skill/), mas adiciona mais coisas boas (veja abaixo)
 
 Estas sêo minhas skills mais populares. Elas te ajudam a alinhar com o agente antes de começar, e a pensar profundamente sobre a mudança que você está fazendo. Use-as _toda_ vez que quiser fazer uma mudança.
 
@@ -88,7 +88,7 @@ Essa concisêo se paga sessêo após sessêo.
 
 </details>
 
-Isso está embutido no [`/grill-with-docs`](./skills/engineering/grill-with-docs/SKILL.md). É uma sessêo de grilling, mas que te ajuda a construir uma linguagem compartilhada com a IA, e a documentar decisões difíceis de explicar em ADRs.
+Isso está embutido no [`/grill-with-docs`](https://linnoff88-dev.github.io/arckhe-mp-skill/). É uma sessêo de grilling, mas que te ajuda a construir uma linguagem compartilhada com a IA, e a documentar decisões difíceis de explicar em ADRs.
 
 É difícil explicar quêo poderoso isso é. Pode ser a única técnica mais legal deste repo. Experimente e veja.
 
@@ -113,9 +113,9 @@ Isso está embutido no [`/grill-with-docs`](./skills/engineering/grill-with-docs
 
 Para testes automatizados, um loop red-green-refactor é crítico. É onde o agente escreve um teste que falha primeiro, depois corrige o teste. Isso ajuda a dar ao agente um nível consistente de feedback que resulta em código muito melhor.
 
-Eu construí uma **skill [`/tdd`](./skills/engineering/tdd/SKILL.md)** que você pode encaixar em qualquer projeto. Ela encoraja red-green-refactor e dá ao agente bastante orientaçêo sobre o que faz testes bons e ruins.
+Eu construí uma **skill [`/tdd`](https://linnoff88-dev.github.io/arckhe-mp-skill/)** que você pode encaixar em qualquer projeto. Ela encoraja red-green-refactor e dá ao agente bastante orientaçêo sobre o que faz testes bons e ruins.
 
-Para debugging, também construí uma skill **[`/diagnose`](./skills/engineering/diagnose/SKILL.md)** que embrulha as melhores práticas de debugging em um loop simples.
+Para debugging, também construí uma skill **[`/diagnose`](https://linnoff88-dev.github.io/arckhe-mp-skill/)** que embrulha as melhores práticas de debugging em um loop simples.
 
 ### #4: Construímos Uma Bola de Lama
 
@@ -133,10 +133,10 @@ Para debugging, também construí uma skill **[`/diagnose`](./skills/engineering
 
 Isso está embutido em cada camada destas skills:
 
-- [`/to-prd`](./skills/engineering/to-prd/SKILL.md) te questiona sobre quais módulos você está tocando antes de criar um PRD
-- [`/zoom-out`](./skills/engineering/zoom-out/SKILL.md) diz ao agente para explicar código no contexto do sistema todo
+- [`/to-prd`](https://linnoff88-dev.github.io/arckhe-mp-skill/) te questiona sobre quais módulos você está tocando antes de criar um PRD
+- [`/zoom-out`](https://linnoff88-dev.github.io/arckhe-mp-skill/) diz ao agente para explicar código no contexto do sistema todo
 
-E crucialmente, [`/improve-codebase-architecture`](./skills/engineering/improve-codebase-architecture/SKILL.md) te ajuda a resgatar um codebase que virou uma bola de lama. Recomendo rodá-la no seu codebase a cada poucos dias.
+E crucialmente, [`/improve-codebase-architecture`](https://linnoff88-dev.github.io/arckhe-mp-skill/) te ajuda a resgatar um codebase que virou uma bola de lama. Recomendo rodá-la no seu codebase a cada poucos dias.
 
 ### Resumo
 
@@ -148,31 +148,31 @@ Os fundamentos de engenharia de software importam mais do que nunca. Estas skill
 
 Skills que uso diariamente pra trabalho de código.
 
-- **[diagnose](./skills/engineering/diagnose/SKILL.md)** — Loop disciplinado de diagnóstico para bugs difíceis e regressões de performance: reproduzir → minimizar → levantar hipóteses → instrumentar → corrigir → teste de regressêo.
-- **[grill-with-docs](./skills/engineering/grill-with-docs/SKILL.md)** — Sessêo de grilling que desafia seu plano contra o modelo de domínio existente, refina terminologia e atualiza `CONTEXT.md` e ADRs inline.
-- **[triage](./skills/engineering/triage/SKILL.md)** — Triagem de issues através de uma máquina de estados de papéis de triagem.
-- **[improve-codebase-architecture](./skills/engineering/improve-codebase-architecture/SKILL.md)** — Encontra oportunidades de aprofundamento em um codebase, informado pela linguagem de domínio em `CONTEXT.md` e as decisões em `docs/adr/`.
-- **[setup-matt-pocock-skills](./skills/engineering/setup-matt-pocock-skills/SKILL.md)** — Faz o scaffold da config por repo (issue tracker, vocabulário de labels de triagem, layout de docs de domínio) que as outras skills de engenharia consomem. Rode uma vez por repo antes de usar `to-issues`, `to-prd`, `triage`, `diagnose`, `tdd`, `improve-codebase-architecture` ou `zoom-out`.
-- **[tdd](./skills/engineering/tdd/SKILL.md)** — Desenvolvimento orientado a testes com um loop red-green-refactor. Constrói features ou corrige bugs uma fatia vertical por vez.
-- **[to-issues](./skills/engineering/to-issues/SKILL.md)** — Quebra qualquer plano, spec ou PRD em issues do GitHub pegáveis de forma independente, usando fatias verticais.
-- **[to-prd](./skills/engineering/to-prd/SKILL.md)** — Transforma o contexto atual da conversa em um PRD e submete como issue do GitHub. Sem entrevista — só sintetiza o que você já discutiu.
-- **[zoom-out](./skills/engineering/zoom-out/SKILL.md)** — Diz ao agente para dar um zoom out e oferecer contexto mais amplo ou uma perspectiva de mais alto nível sobre uma seçêo desconhecida de código.
-- **[prototype](./skills/engineering/prototype/SKILL.md)** — Constrói um protótipo descartável pra dar corpo a um design — ou um app de terminal executável para questões de estado/lógica de negócio, ou várias variações radicalmente diferentes de UI alternáveis a partir de uma única rota.
+- **[diagnose](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Loop disciplinado de diagnóstico para bugs difíceis e regressões de performance: reproduzir → minimizar → levantar hipóteses → instrumentar → corrigir → teste de regressêo.
+- **[grill-with-docs](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Sessêo de grilling que desafia seu plano contra o modelo de domínio existente, refina terminologia e atualiza `CONTEXT.md` e ADRs inline.
+- **[triage](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Triagem de issues através de uma máquina de estados de papéis de triagem.
+- **[improve-codebase-architecture](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Encontra oportunidades de aprofundamento em um codebase, informado pela linguagem de domínio em `CONTEXT.md` e as decisões em `docs/adr/`.
+- **[setup-matt-pocock-skills](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Faz o scaffold da config por repo (issue tracker, vocabulário de labels de triagem, layout de docs de domínio) que as outras skills de engenharia consomem. Rode uma vez por repo antes de usar `to-issues`, `to-prd`, `triage`, `diagnose`, `tdd`, `improve-codebase-architecture` ou `zoom-out`.
+- **[tdd](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Desenvolvimento orientado a testes com um loop red-green-refactor. Constrói features ou corrige bugs uma fatia vertical por vez.
+- **[to-issues](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Quebra qualquer plano, spec ou PRD em issues do GitHub pegáveis de forma independente, usando fatias verticais.
+- **[to-prd](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Transforma o contexto atual da conversa em um PRD e submete como issue do GitHub. Sem entrevista — só sintetiza o que você já discutiu.
+- **[zoom-out](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Diz ao agente para dar um zoom out e oferecer contexto mais amplo ou uma perspectiva de mais alto nível sobre uma seçêo desconhecida de código.
+- **[prototype](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Constrói um protótipo descartável pra dar corpo a um design — ou um app de terminal executável para questões de estado/lógica de negócio, ou várias variações radicalmente diferentes de UI alternáveis a partir de uma única rota.
 
 ### Productivity
 
 Ferramentas gerais de workflow, nêo específicas de código.
 
-- **[caveman](./skills/productivity/caveman/SKILL.md)** — Modo de comunicaçêo ultra-comprimido. Corta uso de tokens em ~75% derrubando enrolaçêo e mantendo acurácia técnica completa.
-- **[grill-me](./skills/productivity/grill-me/SKILL.md)** — Seja entrevistado implacavelmente sobre um plano ou design até que cada ramo da árvore de decisêo esteja resolvido.
-- **[handoff](./skills/productivity/handoff/SKILL.md)** — Compacta a conversa atual em um documento de handoff para que outro agente possa continuar o trabalho.
-- **[write-a-skill](./skills/productivity/write-a-skill/SKILL.md)** — Cria novas skills com estrutura adequada, divulgaçêo progressiva e recursos empacotados.
+- **[caveman](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Modo de comunicaçêo ultra-comprimido. Corta uso de tokens em ~75% derrubando enrolaçêo e mantendo acurácia técnica completa.
+- **[grill-me](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Seja entrevistado implacavelmente sobre um plano ou design até que cada ramo da árvore de decisêo esteja resolvido.
+- **[handoff](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Compacta a conversa atual em um documento de handoff para que outro agente possa continuar o trabalho.
+- **[write-a-skill](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Cria novas skills com estrutura adequada, divulgaçêo progressiva e recursos empacotados.
 
 ### Misc
 
 Ferramentas que mantenho por perto mas raramente uso.
 
-- **[git-guardrails-claude-code](./skills/misc/git-guardrails-claude-code/SKILL.md)** — Configura hooks do Claude Code para bloquear comandos git perigosos (push, reset --hard, clean, etc.) antes que executem.
-- **[migrate-to-shoehorn](./skills/misc/migrate-to-shoehorn/SKILL.md)** — Migra arquivos de teste de asserções de tipo `as` para @total-typescript/shoehorn.
-- **[scaffold-exercises](./skills/misc/scaffold-exercises/SKILL.md)** — Cria estruturas de diretório de exercícios com seções, problemas, soluções e explicações.
-- **[setup-pre-commit](./skills/misc/setup-pre-commit/SKILL.md)** — Configura hooks pre-commit do Husky com lint-staged, Prettier, type checking e testes.
+- **[git-guardrails-claude-code](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Configura hooks do Claude Code para bloquear comandos git perigosos (push, reset --hard, clean, etc.) antes que executem.
+- **[migrate-to-shoehorn](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Migra arquivos de teste de asserções de tipo `as` para @total-typescript/shoehorn.
+- **[scaffold-exercises](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Cria estruturas de diretório de exercícios com seções, problemas, soluções e explicações.
+- **[setup-pre-commit](https://linnoff88-dev.github.io/arckhe-mp-skill/)** — Configura hooks pre-commit do Husky com lint-staged, Prettier, type checking e testes.

@@ -43,9 +43,9 @@ _Avoid_: Client, buyer, account
 
 ## Contexts
 
-- [Ordering](./src/ordering/CONTEXT.md) — receives and tracks customer orders
-- [Billing](./src/billing/CONTEXT.md) — generates invoices and processes payments
-- [Fulfillment](./src/fulfillment/CONTEXT.md) — manages warehouse picking and shipping
+- [Ordering](https://linnoff88-dev.github.io/arckhe-mp-skill/) — receives and tracks customer orders
+- [Billing](https://linnoff88-dev.github.io/arckhe-mp-skill/) — generates invoices and processes payments
+- [Fulfillment](https://linnoff88-dev.github.io/arckhe-mp-skill/) — manages warehouse picking and shipping
 
 ## Relationships
 
