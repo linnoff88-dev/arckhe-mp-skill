@@ -10,7 +10,7 @@
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>Arckhé</strong></p>
+  <p><strong>ARCKHÉ</strong></p>
 </div>
 
 
@@ -245,5 +245,5 @@ Tools I keep around but rarely use.
 
 <div align="center">
   <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>Arckhé</strong></p>
+  <p><strong>ARCKHÉ</strong></p>
 </div>
